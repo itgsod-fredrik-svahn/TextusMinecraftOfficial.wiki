@@ -4,6 +4,8 @@ Här kommer det finnas länkar till dokumentationen där du kan hålla dig uppda
 
 Tidsplan:
 
+***
+
 ### 03-16-2015: Servern ska vara tillgänglig för oss att bygga på den.
 
 ### 03-23-2015: Hemsidan ska vara klar och redo för kunder.
@@ -11,6 +13,8 @@ Tidsplan:
 ### 05-06-2015: Marknadsföring klar.
 
 ### 05-11-2015: Hemsidan och servern ska vara öppen för allmänheten.
+
+***
 
 ## [Hemsidan](https://github.com/itgsod-fredrik-svahn/TextusMinecraftOfficial/wiki/Hemsidan)
 ## [Sitemap](https://github.com/itgsod-fredrik-svahn/TextusMinecraftOfficial/wiki/Sitemap)
