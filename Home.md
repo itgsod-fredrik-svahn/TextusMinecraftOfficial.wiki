@@ -1,1 +1,1 @@
-Welcome to the TextusMinecraftOfficial wiki!
+Välkommen till TextusMinecraftOfficial wikin!
