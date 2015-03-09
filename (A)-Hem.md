@@ -1,10 +1,12 @@
+
+#Hem
 Välkommen till Textus Minecraft server wikin!
 
 Här kommer det finnas länkar till dokumentationen där du kan hålla dig uppdaterad med vårat arbete!
 
-Tidsplan:
-
 ***
+## Tidsplan:
+
 
 ### 03-16-2015: Servern ska vara tillgänglig för oss att bygga på den.
 
