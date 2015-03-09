@@ -13,5 +13,5 @@ Tidsplan:
 ### 05-11-2015: Hemsidan och servern ska vara öppen för allmänheten.
 
 ## [Hemsidan](https://github.com/itgsod-fredrik-svahn/TextusMinecraftOfficial/wiki/Hemsidan)
-
+## [Sitemap](https://github.com/itgsod-fredrik-svahn/TextusMinecraftOfficial/wiki/Sitemap)
 
